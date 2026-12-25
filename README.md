@@ -6,4 +6,4 @@ I’m learning GitHub and building cool stuff along the way.
 - Learning Markdown and making my first commits
 
 ## 📫 Reach Me
-[LinkedIn](www.linkedin.com/in/salilsalunkhe)
+[LinkedIn](https://www.linkedin.com/in/salilsalunkhe)
